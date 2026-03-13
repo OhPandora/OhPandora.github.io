@@ -2,5 +2,5 @@
 
 ### profile
 **Started**: 13/03/2026
-- **Role**: Software Developer
+- **Role**: Software Developer.
 - **Hobbies**: reading, music, cinema. 
